@@ -1,0 +1,18 @@
+# Compiled objects and dependency files
+*.o
+*.d
+
+# Build output and generated reports
+/build/
+/water_quality_monitor
+/water_quality_tests
+/summary_report.txt
+*.tmp
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

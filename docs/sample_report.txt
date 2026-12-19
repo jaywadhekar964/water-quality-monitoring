@@ -1,0 +1,14 @@
+WATER QUALITY MONITORING - SUMMARY REPORT
+===========================================
+Total samples : 12
+SAFE          : 4
+WARNING       : 3
+UNSAFE        : 5
+
+UNSAFE SAMPLE LIST
+------------------
+WQ-004 | North Zone | 2026-12-04
+WQ-005 | East Station | 2026-12-05
+WQ-006 | East Station | 2026-12-06
+WQ-009 | West Zone | 2026-12-09
+WQ-012 | Hospital Zone | 2026-12-12
